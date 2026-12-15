@@ -1,0 +1,37 @@
+:root{
+  --primary:#0d6efd;
+  --muted:#6c757d;
+  --bg:#f8f9fa;
+  --card-bg:#ffffff;
+  --soft:#f1f5f9;
+}
+body{
+  background:var(--bg);
+  color:#212529;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.card-modern{
+  border-radius:0.75rem;
+  box-shadow:0 6px 18px rgba(18, 38, 63, 0.06);
+  background:var(--card-bg);
+}
+.btn-rounded{
+  border-radius: 0.6rem;
+  padding: 0.55rem 1.1rem;
+}
+.form-control:focus{
+  box-shadow:0 0 0 0.2rem rgba(13,110,253,0.12);
+}
+.brand{
+  font-weight:700;
+  color:var(--primary);
+}
+.fade-in{
+  animation:fadeIn .36s ease-out both;
+}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.loading-spinner{
+  width:1.2rem;height:1.2rem;border-width:.18rem;
+}
+.admin-stats .card-body{display:flex;gap:1rem;align-items:center}
+.muted-small{color:var(--muted);font-size:0.9rem}
